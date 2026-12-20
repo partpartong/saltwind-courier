@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saltwind Courier — a mail-plane flight game</title>
+<meta name="description" content="Thread ten glowing delivery rings over a sunset archipelago in your little mail plane, then land on the island strip before the fuel runs out.">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0a1626;
+    height: 100%;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #stage {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(120% 120% at 50% 30%, #173656 0%, #0a1626 70%);
+  }
+  canvas#sky {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    display: block;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+    cursor: crosshair;
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Saltwind Courier flight game canvas"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
